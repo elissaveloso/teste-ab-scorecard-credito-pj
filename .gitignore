@@ -1,0 +1,14 @@
+# banco gerado pelo pipeline (recriado com: python executar_pipeline.py)
+dados/*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# sistema
+.DS_Store
+Thumbs.db
